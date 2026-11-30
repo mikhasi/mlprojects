@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "device": "cpu",
+  "best_test_acc": 0.9141,
+  "overall_median_epoch_time_sec": 22.20976320002228,
+  "single_sample_median_latency_ms": 0.3996000159531832,
+  "checkpoint_path": "E:\\mlprojects\\lab06\\results\\checkpoints\\fashion_cnn_best.pt"
+}

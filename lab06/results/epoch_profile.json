@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "device": "cpu",
+  "median_epoch_sec": 17.70144829992205,
+  "shares_pct": {
+    "data_loading": 36.2417207988039,
+    "forward_pass": 24.90497367523981,
+    "backward_pass": 35.34999954462682,
+    "optimizer_step": 3.5033059813294765
+  }
+}

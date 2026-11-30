@@ -1,0 +1,44 @@
+seed: 42
+device: "auto"  # "auto", "cpu", or "cuda"
+
+data:
+  dataset_name: "fashion_mnist"
+  batch_size: 128
+  num_workers: 2
+
+model:
+  name: "FashionCNN"
+  num_classes: 10
+
+training:
+  epochs: 5
+  learning_rate: 0.001
+  optimizer: "adam"  # "adam" or "sgd"
+  weight_decay: 0.0
+
+timing:
+  epoch_warmup: 1
+  epoch_repeats: 5          # >= 5 repeats; median reported
+  single_sample_warmup: 1
+  single_sample_repeats: 100  # 100 repeats for single-sample inference; median reported
+
+checkpoint:
+  dir: "checkpoints"        # Saved under root/lab/src/checkpoints (or resolved relative to script)
+  filename: "fashion_cnn_best.pt"
+  save_best_only: true
+
+mlflow:
+  experiment_name: "lab_fashion_cnn"
+  run_name: "fashion_cnn_yaml_run"
+  tracking_uri: "sqlite:///../results/mlflow.db"
+
+profiling:
+  warmup_epochs: 1
+  profile_repeats: 5          # >= 5 repeats; median reported alongside stage shares
+  trace_dir: "profiler_traces"
+
+batch_size_study:
+  sizes: [32, 64, 128, 256, 512]
+  epochs: 5
+  throughput_warmup: 1
+  throughput_repeats: 5       # >= 5 repeats; median reported
