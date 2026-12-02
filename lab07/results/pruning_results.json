@@ -1,0 +1,83 @@
+{
+  "unstructured_global": [
+    {
+      "target_sparsity": 0.0,
+      "actual_sparsity": 0.0,
+      "accuracy_pct": 90.12
+    },
+    {
+      "target_sparsity": 0.25,
+      "actual_sparsity": 0.25,
+      "accuracy_pct": 92.02
+    },
+    {
+      "target_sparsity": 0.5,
+      "actual_sparsity": 0.5,
+      "accuracy_pct": 91.77
+    },
+    {
+      "target_sparsity": 0.75,
+      "actual_sparsity": 0.75,
+      "accuracy_pct": 91.8
+    },
+    {
+      "target_sparsity": 0.9,
+      "actual_sparsity": 0.9,
+      "accuracy_pct": 90.96
+    },
+    {
+      "target_sparsity": 0.95,
+      "actual_sparsity": 0.95,
+      "accuracy_pct": 88.69
+    }
+  ],
+  "unstructured_per_layer": [
+    {
+      "target_sparsity": 0.0,
+      "actual_sparsity": 0.0,
+      "accuracy_pct": 90.12
+    },
+    {
+      "target_sparsity": 0.25,
+      "actual_sparsity": 0.25,
+      "accuracy_pct": 91.98
+    },
+    {
+      "target_sparsity": 0.5,
+      "actual_sparsity": 0.5,
+      "accuracy_pct": 91.37
+    },
+    {
+      "target_sparsity": 0.75,
+      "actual_sparsity": 0.75,
+      "accuracy_pct": 90.22
+    },
+    {
+      "target_sparsity": 0.9,
+      "actual_sparsity": 0.9,
+      "accuracy_pct": 83.62
+    },
+    {
+      "target_sparsity": 0.95,
+      "actual_sparsity": 0.95,
+      "accuracy_pct": 62.03
+    }
+  ],
+  "structured_l2_filters": [
+    {
+      "filter_prune_ratio": 0.1,
+      "actual_sparsity": 0.0369,
+      "accuracy_pct": 91.85
+    },
+    {
+      "filter_prune_ratio": 0.25,
+      "actual_sparsity": 0.0909,
+      "accuracy_pct": 91.94
+    },
+    {
+      "filter_prune_ratio": 0.5,
+      "actual_sparsity": 0.1818,
+      "accuracy_pct": 91.41
+    }
+  ]
+}

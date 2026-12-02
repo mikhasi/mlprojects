@@ -1,0 +1,29 @@
+{
+  "device": "cpu",
+  "T": 4.0,
+  "alpha": 0.5,
+  "teacher": {
+    "model": "OversizedFashionCNN (Teacher)",
+    "test_accuracy_pct": 90.12,
+    "parameters": 1016762,
+    "model_size_mb": 3.8829,
+    "single_sample_median_latency_ms": 1.6187,
+    "batch_median_latency_ms": 77.28
+  },
+  "student_without_teacher": {
+    "model": "StudentCNN (Standalone)",
+    "test_accuracy_pct": 86.91,
+    "parameters": 110986,
+    "model_size_mb": 0.4277,
+    "single_sample_median_latency_ms": 0.6469,
+    "batch_median_latency_ms": 18.1264
+  },
+  "student_with_teacher": {
+    "model": "StudentCNN (Distilled)",
+    "test_accuracy_pct": 87.38,
+    "parameters": 110986,
+    "model_size_mb": 0.4277,
+    "single_sample_median_latency_ms": 0.6463,
+    "batch_median_latency_ms": 17.8259
+  }
+}
