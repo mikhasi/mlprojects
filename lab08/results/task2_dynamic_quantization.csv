@@ -1,0 +1,3 @@
+model,backend,accuracy,size_mb,single_sample_infer_median_ms,batch_128_infer_median_ms
+fp32_baseline,fbgemm,0.8634,0.3901824951171875,0.09630003478378057,0.32855005702003837
+dynamic_int8,fbgemm,0.8638,0.1007537841796875,0.24334999034181237,0.5196999991312623

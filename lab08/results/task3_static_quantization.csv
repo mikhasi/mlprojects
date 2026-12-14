@@ -1,0 +1,3 @@
+model,backend,calibration_samples,accuracy,size_mb,single_sample_infer_median_ms,batch_128_infer_median_ms
+fp32_baseline,fbgemm,0,0.8634,0.3902435302734375,0.10715000098571181,0.3067500074394047
+static_int8,fbgemm,500,0.864,0.10429763793945312,0.2863500267267227,0.5130500067025423

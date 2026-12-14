@@ -1,0 +1,8 @@
+variant,backend,accuracy,size_kb,single_sample_latency_ms,batch_128_latency_ms
+baseline,fbgemm,0.8714,797.11,0.1174,0.6107
+pruned,fbgemm,0.8781,797.11,0.1231,0.6024
+distilled,fbgemm,0.8556,200.86,0.1033,0.3263
+dynamic_quant,fbgemm,0.871,202.92,0.2753,0.7319
+static_quant,fbgemm,0.8723,208.55,0.288,0.6846
+pruned+quant,fbgemm,0.8785,208.55,0.283,0.6897
+distilled+quant,fbgemm,0.8557,55.93,0.2467,0.3982
